@@ -1,4 +1,4 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
-"","2","test","chromium","2026-12-18","failed","2026-12-18","","login.spec.js","",""
-"","3","get started link","chromium","2026-12-18","failed","2026-12-18","","example.spec.js","",""
-"","2","has title","chromium","2026-12-18","failed","2026-12-18","","example.spec.js","",""
+"","5","get started link","chromium","2026-12-18","failed","2026-12-18","","example.spec.js","",""
+"","4","test","chromium","2026-12-18","failed","2026-12-18","","login.spec.js","",""
+"","4","has title","chromium","2026-12-18","failed","2026-12-18","","example.spec.js","",""
